@@ -1,7 +1,6 @@
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
-import 'leaflet.markercluster';
-import 'leaflet.markercluster/dist/MarkerCluster.css';
+import { MarkerClusterGroup } from 'leaflet.markercluster';
 import 'leaflet.markercluster/dist/MarkerCluster.Default.css';
 
 let map;
@@ -17,7 +16,7 @@ function initMap() {
     attribution: '&copy; <a href="https://openstreetmap.org">OpenStreetMap</a> contributors',
   }).addTo(map);
 
-  clusterGroup = L.markerClusterGroup({
+  clusterGroup = new MarkerClusterGroup({
     iconCreateFunction(cluster) {
       const count = cluster.getChildCount();
       return L.divIcon({

@@ -9,6 +9,7 @@ $isStaging = $environment === 'staging';
 $isProduction = $environment === 'production';
 
 $config = GeneralConfig::create()
+    ->sendPoweredByHeader(false)
     // --- Environment ---
     ->devMode((bool)(App::env('DEV_MODE') ?? false))
     ->isSystemLive((bool)(App::env('IS_SYSTEM_LIVE') ?? false))

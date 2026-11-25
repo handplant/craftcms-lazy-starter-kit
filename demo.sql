@@ -1531,7 +1531,7 @@ CREATE TABLE `sessions` (
   KEY `idx_tqvqxzvbbfyujoqcjlsxsslhixseyxdxfhoa` (`dateUpdated`),
   KEY `idx_oklrkjmkufdqzgyqhzqmhnrwktxaqosboaea` (`userId`),
   CONSTRAINT `fk_knobghzsbvqovvqqlgrtmnlimunnbyujwcsl` FOREIGN KEY (`userId`) REFERENCES `users` (`id`) ON DELETE CASCADE
-) ENGINE=InnoDB AUTO_INCREMENT=397 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_520_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=398 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_520_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -2053,7 +2053,7 @@ CREATE TABLE `widgets` (
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-11-20 12:59:03
+-- Dump completed on 2026-11-25 16:46:55
 -- MySQL dump 10.13  Distrib 8.0.40, for Linux (aarch64)
 --
 -- Host: db    Database: db
@@ -2471,7 +2471,7 @@ commit;
 LOCK TABLES `info` WRITE;
 /*!40000 ALTER TABLE `info` DISABLE KEYS */;
 set autocommit=0;
-INSERT INTO `info` VALUES (1,'5.12.1','5.12.0.2',0,'tnacrdthriig','3@kiupkvsoad','2025-10-01 13:05:16','2026-11-13 15:13:39','57e79d04-1455-41cb-87ac-7b9a70694f66');
+INSERT INTO `info` VALUES (1,'5.12.3','5.12.0.2',0,'tnacrdthriig','3@kiupkvsoad','2025-10-01 13:05:16','2026-11-25 14:59:42','57e79d04-1455-41cb-87ac-7b9a70694f66');
 /*!40000 ALTER TABLE `info` ENABLE KEYS */;
 UNLOCK TABLES;
 commit;
@@ -2609,7 +2609,7 @@ commit;
 LOCK TABLES `plugins` WRITE;
 /*!40000 ALTER TABLE `plugins` DISABLE KEYS */;
 set autocommit=0;
-INSERT INTO `plugins` VALUES (1,'ckeditor','5.9.0','5.6.0.0','2025-10-01 13:05:16','2025-10-01 13:05:17','2026-11-13 12:35:23','e3ba88a0-10be-4c3f-9f81-f86425706a10'),(2,'datastar','1.0.5','1.0.0','2025-10-01 13:05:17','2025-10-01 13:05:17','2026-11-13 12:35:23','9211dcde-a7f2-4a6f-bd52-43e18848cbe5'),(5,'image-resizer','4.0.20','2.0.0','2025-10-01 13:05:17','2025-10-01 13:05:17','2026-11-13 12:35:23','18887c52-cc2a-4833-b317-1ae25ab9a855'),(6,'seomate','3.3.2','1.0.0','2025-10-01 13:05:17','2025-10-01 13:05:17','2026-11-13 12:35:23','fa8c7aa4-7846-4f73-8700-d62c73dfe777'),(8,'vite','5.0.2','1.0.0','2025-10-01 13:05:17','2025-10-01 13:05:17','2026-08-11 13:23:05','b85d2133-ada5-4647-bda5-55f41a1d0eef'),(10,'simplemap','5.0.4','3.4.2','2025-11-07 12:29:18','2025-11-07 12:29:18','2025-11-07 12:29:18','a97a85e9-1c9b-4418-95a2-bd5727de5903'),(11,'feed-me','6.17.0','5.14.0','2025-11-26 13:42:38','2025-11-26 13:42:38','2026-11-13 12:35:23','3a65f987-9b5c-4a02-bad2-3d0f0386d7e6'),(13,'llm-ready','1.15.0','1.5.0','2026-04-10 08:42:41','2026-04-10 08:42:41','2026-11-20 11:46:58','6e422fb8-2048-4717-b88b-dcd8525c1ed4');
+INSERT INTO `plugins` VALUES (1,'ckeditor','5.10.0','5.6.0.0','2025-10-01 13:05:16','2025-10-01 13:05:17','2026-11-25 14:59:29','e3ba88a0-10be-4c3f-9f81-f86425706a10'),(2,'datastar','1.0.5','1.0.0','2025-10-01 13:05:17','2025-10-01 13:05:17','2026-11-13 12:35:23','9211dcde-a7f2-4a6f-bd52-43e18848cbe5'),(5,'image-resizer','4.0.21','2.0.0','2025-10-01 13:05:17','2025-10-01 13:05:17','2026-11-25 14:59:29','18887c52-cc2a-4833-b317-1ae25ab9a855'),(6,'seomate','3.4.0','1.0.0','2025-10-01 13:05:17','2025-10-01 13:05:17','2026-11-25 14:59:29','fa8c7aa4-7846-4f73-8700-d62c73dfe777'),(8,'vite','5.0.2','1.0.0','2025-10-01 13:05:17','2025-10-01 13:05:17','2026-08-11 13:23:05','b85d2133-ada5-4647-bda5-55f41a1d0eef'),(10,'simplemap','5.0.4','3.4.2','2025-11-07 12:29:18','2025-11-07 12:29:18','2025-11-07 12:29:18','a97a85e9-1c9b-4418-95a2-bd5727de5903'),(11,'feed-me','6.18.0','5.14.0','2025-11-26 13:42:38','2025-11-26 13:42:38','2026-11-25 14:59:29','3a65f987-9b5c-4a02-bad2-3d0f0386d7e6'),(13,'llm-ready','1.15.0','1.5.0','2026-04-10 08:42:41','2026-04-10 08:42:41','2026-11-20 11:46:58','6e422fb8-2048-4717-b88b-dcd8525c1ed4');
 /*!40000 ALTER TABLE `plugins` ENABLE KEYS */;
 UNLOCK TABLES;
 commit;
@@ -2942,7 +2942,7 @@ commit;
 LOCK TABLES `users` WRITE;
 /*!40000 ALTER TABLE `users` DISABLE KEYS */;
 set autocommit=0;
-INSERT INTO `users` VALUES (9,NULL,NULL,1,0,0,0,1,'admin',NULL,NULL,NULL,'webworker.ag@gmail.com','$2y$13$b25x.V0nJZQWv0Q2FT/PzeCoRROrpjVXBLwqtz31beWx/67Je9RkS','2026-11-15 14:17:43',NULL,NULL,NULL,'2026-11-15 14:15:36',NULL,1,NULL,NULL,NULL,0,'2026-11-15 14:17:08','2025-10-01 13:05:18','2026-11-15 14:17:43');
+INSERT INTO `users` VALUES (9,NULL,NULL,1,0,0,0,1,'admin',NULL,NULL,NULL,'webworker.ag@gmail.com','$2y$13$b25x.V0nJZQWv0Q2FT/PzeCoRROrpjVXBLwqtz31beWx/67Je9RkS','2026-11-25 15:34:54',NULL,NULL,NULL,'2026-11-15 14:15:36',NULL,1,NULL,NULL,NULL,0,'2026-11-15 14:17:08','2025-10-01 13:05:18','2026-11-25 15:34:54');
 /*!40000 ALTER TABLE `users` ENABLE KEYS */;
 UNLOCK TABLES;
 commit;
@@ -3007,4 +3007,4 @@ commit;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-11-20 12:59:03
+-- Dump completed on 2026-11-25 16:46:55
