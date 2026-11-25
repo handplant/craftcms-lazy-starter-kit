@@ -2,7 +2,7 @@
   "require": {
     "craftcms/ckeditor": "^5.10.0",
     "craftcms/cms": "^5.12.3",
-    "craftcms/feed-me": "^6.18.0",
+    "craftcms/feed-me": "^6.19.0",
     "ether/simplemap": "5.0.4",
     "johnfmorton/craft-llm-ready": "^1.15.0",
     "nystudio107/craft-vite": "^5.0.2",
