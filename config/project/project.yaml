@@ -1,4 +1,4 @@
-dateModified: 1794582819
+dateModified: 1796029043
 elementSources:
   craft\elements\Entry:
     -
@@ -178,6 +178,10 @@ meta:
     f1af4550-8b3b-46b7-926d-f0807cac7bf3: Cards # Cards
     f2506d06-ffe1-4e72-a921-0af05fc12846: 'Matrix - Buttons' # Matrix - Buttons
     fc1678db-7daa-402b-98b5-2192610a46e4: Feature # Feature
+mcp:
+  authorizationRoute: /admin/mcp/auth
+  enabled: true
+  route: /admin/mcp
 plugins:
   ckeditor:
     edition: standard
