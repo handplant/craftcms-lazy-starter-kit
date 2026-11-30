@@ -110,6 +110,10 @@ fs:
       path: $SITE_TRANSFORMS_PATH
     type: craft\fs\Local
     url: $SITE_TRANSFORMS_URL
+mcp:
+  authorizationRoute: /admin/mcp/auth
+  enabled: true
+  route: /admin/mcp
 meta:
   __names__:
     0a5600e8-07a6-4292-bc21-d0e142d9dc22: 'Matrix - Builder' # Matrix - Builder
@@ -178,10 +182,6 @@ meta:
     f1af4550-8b3b-46b7-926d-f0807cac7bf3: Cards # Cards
     f2506d06-ffe1-4e72-a921-0af05fc12846: 'Matrix - Buttons' # Matrix - Buttons
     fc1678db-7daa-402b-98b5-2192610a46e4: Feature # Feature
-mcp:
-  authorizationRoute: /admin/mcp/auth
-  enabled: true
-  route: /admin/mcp
 plugins:
   ckeditor:
     edition: standard
