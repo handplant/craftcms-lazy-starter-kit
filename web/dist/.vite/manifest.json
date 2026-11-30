@@ -4,7 +4,7 @@
     "name": "rolldown-runtime"
   },
   "src/js/app.js": {
-    "file": "assets/app-DdMMA4fL.js",
+    "file": "assets/app-CuVDW3yl.js",
     "name": "app",
     "src": "src/js/app.js",
     "isEntry": true,
@@ -12,7 +12,7 @@
       "_rolldown-runtime-WkwZ5CU-.js"
     ],
     "css": [
-      "assets/app-BU6L_uSj.css"
+      "assets/app-3BDBDSXt.css"
     ]
   },
   "src/js/map.js": {

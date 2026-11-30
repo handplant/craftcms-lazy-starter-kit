@@ -6,10 +6,17 @@
 
     <header class="ui-block ui-block-header">
       <div class="ui-container">
-        <div class="flex justify-between mb-2">
-          {% if entry.date %}
-            <p class="text-pop-on ui-bold">
-              {{ entry.date|date('d.m.Y') }}
+        <div class="flex flex-wrap items-center justify-between gap-x-3 gap-y-2 mb-2">
+          {% if entry.date or entry.aiGenerated %}
+            <p class="flex flex-wrap items-center gap-x-3 gap-y-1">
+              {% if entry.date %}
+                <time class="text-pop-on ui-bold" datetime="{{ entry.date|date('Y-m-d') }}">
+                  {{ entry.date|date('d.m.Y') }}
+                </time>
+              {% endif %}
+              {% if entry.aiGenerated %}
+                <span class="ui-ai-label">{{ 'Drafted with AI'|t }}</span>
+              {% endif %}
             </p>
           {% endif %}
           {% if category %}
