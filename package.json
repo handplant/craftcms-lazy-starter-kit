@@ -11,7 +11,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "@zackad/prettier-plugin-twig": "^0.18.1",
     "tailwindcss": "^4.3.5",
-    "vite": "^8.3.8"
+    "vite": "^8.4.0"
   },
   "dependencies": {
     "embla-carousel": "^8.6.0",
