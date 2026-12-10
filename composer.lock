@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "0039bc54dddb6957fbdf4cec6979b554",
+    "content-hash": "347f157ec1c8f0db59dc56d9efcad5e8",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -667,15 +667,15 @@
         },
         {
             "name": "craftcms/ckeditor",
-            "version": "5.10.0",
+            "version": "5.11.2",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/craftcms/ckeditor/zipball/f52060aeb6e4c9e35532e50cb449c9bbc8a9a96b",
-                "reference": "f52060aeb6e4c9e35532e50cb449c9bbc8a9a96b",
+                "url": "https://api.github.com/repos/craftcms/ckeditor/zipball/9b4326d80175a65b05483054d306efacf4b1a54d",
+                "reference": "9b4326d80175a65b05483054d306efacf4b1a54d",
                 "shasum": ""
             },
             "require": {
-                "craftcms/cms": "^5.10.0",
+                "craftcms/cms": "^5.12.2",
                 "craftcms/html-field": "^3.6.0",
                 "embed/embed": "^4.4",
                 "nystudio107/craft-code-editor": ">=1.0.8 <=1.0.13 || ^1.0.16",
@@ -716,15 +716,15 @@
                 "docs": "https://github.com/craftcms/ckeditor/blob/5.x/README.md",
                 "rss": "https://github.com/craftcms/ckeditor/commits/5.x.atom"
             },
-            "time": "2026-11-24T19:00:25+00:00"
+            "time": "2026-12-08T19:47:27+00:00"
         },
         {
             "name": "craftcms/cms",
-            "version": "5.12.4",
+            "version": "5.12.5",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/craftcms/cms/zipball/054dfbd9f40a2758bd61f431211dd9b1d633b7e2",
-                "reference": "054dfbd9f40a2758bd61f431211dd9b1d633b7e2",
+                "url": "https://api.github.com/repos/craftcms/cms/zipball/70a1fe02c4dbc930a22ff9878d7aae8640557d00",
+                "reference": "70a1fe02c4dbc930a22ff9878d7aae8640557d00",
                 "shasum": ""
             },
             "require": {
@@ -748,8 +748,8 @@
                 "ext-pdo": "*",
                 "ext-zip": "*",
                 "guzzlehttp/guzzle": "^7.2.0",
-                "illuminate/collections": "^v10.42.0",
-                "illuminate/support": "^10.49",
+                "illuminate/collections": "^v10.42.0|^11.0",
+                "illuminate/support": "^10.49|^11.0",
                 "league/oauth2-server": "^9.0",
                 "league/uri": "^7.0",
                 "mcp/sdk": "~0.9.0",
@@ -827,7 +827,7 @@
                 "docs": "https://craftcms.com/docs/5.x/",
                 "rss": "https://github.com/craftcms/cms/releases.atom"
             },
-            "time": "2026-11-25T18:17:48+00:00"
+            "time": "2026-12-01T19:46:34+00:00"
         },
         {
             "name": "craftcms/feed-me",
@@ -2588,11 +2588,11 @@
         },
         {
             "name": "johnfmorton/craft-llm-ready",
-            "version": "1.15.0",
+            "version": "1.16.3",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/johnfmorton/craft-llm-ready/zipball/fcc84cfa5e19bbf5622f8987a4a6b94baac17da0",
-                "reference": "fcc84cfa5e19bbf5622f8987a4a6b94baac17da0",
+                "url": "https://api.github.com/repos/johnfmorton/craft-llm-ready/zipball/221672b1b73f974d99ebc0cc3bc9e9084e5f5d2f",
+                "reference": "221672b1b73f974d99ebc0cc3bc9e9084e5f5d2f",
                 "shasum": ""
             },
             "require": {
@@ -2631,7 +2631,7 @@
                 "issues": "https://github.com/johnfmorton/craft-llm-ready/issues?state=open",
                 "source": "https://github.com/johnfmorton/craft-llm-ready"
             },
-            "time": "2026-11-18T20:34:21+00:00"
+            "time": "2026-12-02T21:59:15+00:00"
         },
         {
             "name": "lcobucci/jwt",

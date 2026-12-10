@@ -1,4 +1,4 @@
-dateModified: 1796030928
+dateModified: 1796899424
 elementSources:
   craft\elements\Entry:
     -
@@ -202,7 +202,7 @@ plugins:
   llm-ready:
     edition: standard
     enabled: true
-    schemaVersion: 1.5.0
+    schemaVersion: 1.6.0
     settings:
       analyticsRetentionDays: 90
       authorOverride: webworker
