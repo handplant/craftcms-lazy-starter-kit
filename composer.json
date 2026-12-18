@@ -3,7 +3,7 @@
     "craftcms/ckeditor": "^5.11.2",
     "craftcms/cms": "^5.12.6",
     "craftcms/feed-me": "^6.20.0",
-    "ether/simplemap": "5.0.4",
+    "ether/simplemap": "^5.0.5",
     "johnfmorton/craft-llm-ready": "^1.16.4",
     "nystudio107/craft-vite": "^5.0.2",
     "putyourlightson/craft-datastar": "^1.0.5",
